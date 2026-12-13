@@ -6,6 +6,8 @@ Official developer resources for [whats360.live](https://whats360.live?utm_sourc
 
 > Source of truth: the whats360.live dashboard and https://whats360.live. This hub documents only what whats360.live documents officially. Gaps are marked.
 
+Using the dashboard? Start with the [Whats360 platform guide](https://github.com/whats360-api/whats360-platform-docs) or [choose the right documentation by task](platform-documentation.md).
+
 ## What is whats360.live?
 whats360.live helps businesses manage WhatsApp conversations as a team. Features listed on the official site:
 - Shared inbox with permissions and chat assignment
