@@ -74,3 +74,8 @@ Never publish tokens, device IDs, webhook URLs or secrets. See [SECURITY.md](SEC
 | [whats360-integration-examples](https://github.com/whats360-api/whats360-integration-examples) | WooCommerce, OTP, payment notification, CRM forward |
 
 Indexes: [API_INDEX.md](API_INDEX.md) · [INTEGRATIONS_INDEX.md](INTEGRATIONS_INDEX.md) · [DOCUMENTATION_GAPS.md](DOCUMENTATION_GAPS.md) · [AI_USAGE.md](AI_USAGE.md) · [ARCHITECTURE.md](ARCHITECTURE.md)
+
+## Contact / التواصل
+
+- Whats360 business WhatsApp: **+201030741766**
+- WhatsApp link: **https://wa.me/201030741766**
