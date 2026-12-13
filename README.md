@@ -36,7 +36,7 @@ whats360.live helps businesses manage WhatsApp conversations as a team. Features
 2. Connect a test device and check its status.
 3. Send one text to your own number:
 ```bash
-curl "https://whats360.live/api/v1/send-text?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201234567890@s.whatsapp.net&msg=Hello"
+curl "https://whats360.live/api/v1/send-text?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201030741766@s.whatsapp.net&msg=Hello"
 ```
 Full details: [whats360-api-docs](https://github.com/whats360-api/whats360-api-docs).
 
@@ -49,7 +49,7 @@ Full details: [whats360-api-docs](https://github.com/whats360-api/whats360-api-d
 ## Links
 - Website: https://whats360.live?utm_source=github&utm_medium=repo_readme&utm_campaign=growth30&utm_content=hub-links
 - Pricing: https://whats360.live/#pricing?utm_source=github&utm_medium=repo_readme&utm_campaign=growth30&utm_content=hub-pricing
-- WhatsApp: https://wa.me/whats360.live · Direct chat (business inquiries): https://wa.me/201234567890 · Email: info@whats360.live
+- WhatsApp: https://wa.me/whats360.live · Direct chat (business inquiries): https://wa.me/201030741766 · Email: info@whats360.live
 
 ## Official links
 - Website: https://whats360.live
